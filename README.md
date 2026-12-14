@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yara! 👋
 
-<!--
-**YKH02/YKH02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information Technology student interested in exploring different areas of technology and expanding my technical skills.
 
-Here are some ideas to get you started:
+### Technologies I've Worked With
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- Firebase
+- Python
+- Figma
+
+### Featured Project
+
+**QrAidex – Emergency Reporting System**
+
+A collaborative web-based emergency reporting project developed during Medathon Hackathon.
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/yara-al-ghamdi-01a32b402/)
